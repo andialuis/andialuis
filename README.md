@@ -18,10 +18,10 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 | :--- | :--- | :--- | :--- |
 | [**`carpeta-pedagogica-2.0`**](https://github.com/andialuis/carpeta-pedagogica-2.0) | Gestión curricular, analítica DUA/CBL y dosieres Word automatizados | Python · Pipeline modular | Público |
 | [**`mural-leyendas-santa-cruz-ar`**](https://github.com/andialuis/mural-leyendas-santa-cruz-ar) | Mural escolar WebAR con 21 obras cruceñas, relieve 2.5D y hologramas | JS · A-Frame · MindAR · CI | Público |
-| **`cretar-agentes-docentes`** | 7 plantillas CRETA+R validadas por esquema + compilador CLI + builder HTML offline | Markdown · JSON Schema · Python · HTML | Listo con CI y tests |
-| **`peaje-de-entrada-aula`** | App de *práctica de recuperación* en 5 min con marcador cooperativo y modo proyector | HTML/JS/CSS 1 archivo 100 % offline | Listo con CI y tests |
-| **`boletin-dos-columnas-y-filtros`** | Separación académica/convivencia + alertas Semana 2 + Protocolo 4 Filtros | Google Apps Script · Python CLI · HTML | Listo con CI y tests |
-| **`dataset-neuromitos-apa7`** | Base abierta de 21 bulos del Apéndice I + 21 DOIs en BibTeX + Frictionless Data | CSV · JSON · BibTeX · Python · CFF | Listo con CI y tests |
+| [**`cretar-agentes-docentes`**](https://github.com/andialuis/cretar-agentes-docentes) | 7 plantillas CRETA+R validadas por esquema + compilador CLI + builder HTML offline | Markdown · JSON Schema · Python · HTML | Público · Validado |
+| [**`peaje-de-entrada-aula`**](https://github.com/andialuis/peaje-de-entrada-aula) | App de *práctica de recuperación* en 5 min con marcador cooperativo y modo proyector | HTML/JS/CSS 1 archivo 100 % offline | Público · Validado |
+| [**`boletin-dos-columnas-y-filtros`**](https://github.com/andialuis/boletin-dos-columnas-y-filtros) | Separación académica/convivencia + alertas Semana 2 + Protocolo 4 Filtros | Google Apps Script · Python CLI · HTML | Público · Validado |
+| [**`dataset-neuromitos-apa7`**](https://github.com/andialuis/dataset-neuromitos-apa7) | Base abierta de 21 bulos del Apéndice I + 32 DOIs en BibTeX + Frictionless Data | CSV · JSON · BibTeX · Python · CFF | Público · Validado |
 
 ---
 
