@@ -2,6 +2,7 @@
 
 [![Web Oficial](https://img.shields.io/badge/Web-andialuis.com-0D1E36?style=flat-square)](https://andialuis.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andialuis-0A66C2?style=flat-square)](https://www.linkedin.com/in/andialuis/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7426--666X-A6CE39?style=flat-square)](https://orcid.org/0009-0000-7426-666X)
 [![Laboratorio IA](https://img.shields.io/badge/Laboratorio_IA-CRETA%2BR-B93822?style=flat-square)](https://andialuis.com/laboratorio)
 [![Libro Gratis](https://img.shields.io/badge/Libro-Edición_Gratuita_DOI-D97706?style=flat-square)](https://andialuis.com/libro#leer-gratis)
 [![YouTube](https://img.shields.io/badge/YouTube-@luisalfredoandia-C4302B?style=flat-square)](https://www.youtube.com/@luisalfredoandia)
