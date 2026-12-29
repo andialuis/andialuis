@@ -1,11 +1,12 @@
 ### Luis Alfredo Andia Valverde
 
 [![Web Oficial](https://img.shields.io/badge/Web-andialuis.com-0D1E36?style=flat-square)](https://andialuis.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-andialuis-0A66C2?style=flat-square)](https://www.linkedin.com/in/andialuis/)
 [![Laboratorio IA](https://img.shields.io/badge/Laboratorio_IA-CRETA%2BR-B93822?style=flat-square)](https://andialuis.com/laboratorio)
-[![Libro](https://img.shields.io/badge/Libro-Muestra_30_págs-D97706?style=flat-square)](https://andialuis.com/libro)
+[![Libro Gratis](https://img.shields.io/badge/Libro-Edición_Gratuita_DOI-D97706?style=flat-square)](https://andialuis.com/libro#leer-gratis)
 [![YouTube](https://img.shields.io/badge/YouTube-@luisalfredoandia-C4302B?style=flat-square)](https://www.youtube.com/@luisalfredoandia)
 
-**Psicopedagogo · Magíster en Educación Superior · Coordinador General Escolar · Docente de Posgrado y Asesor de Tesis (UCB / UAGRM)**  
+**Psicopedagogo · Magíster en Educación Superior · Ex Coordinador General Escolar · Docente de Posgrado y Asesor de Tesis (UCB / UAGRM)**  
 *Santa Cruz de la Sierra, Bolivia*
 
 Exploro la intersección entre **didáctica basada en evidencia, gestión escolar e inteligencia artificial bajo control humano (*human-in-the-loop*)**. Mis herramientas parten de una premisa simple: la tecnología sirve únicamente si libera tiempo humano del maestro y funciona incluso cuando falla la red eléctrica o el wifi (**Plan B sin enchufe**).
@@ -28,9 +29,10 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 ### Ecosistema en Línea y Obra Publicada
 
 - **Portal principal y Hoja de Vida:** [andialuis.com](https://andialuis.com) · [andialuis.com/cv](https://andialuis.com/cv)
+- **LinkedIn profesional:** [linkedin.com/in/andialuis](https://www.linkedin.com/in/andialuis/)
 - **Laboratorio Docente IA:** [andialuis.com/laboratorio](https://andialuis.com/laboratorio) *(Diagnóstico psicométrico de mitos educativos, humor docente y simulador CRETA+R)*
-- **10 Ensayos con exportación APA 7, BibTeX y RIS:** [andialuis.com/blog](https://andialuis.com/blog)
-- **Libro:** [*Didáctica con Viveza Criolla: El camino del maestro para que un robot no lo reemplace*](https://andialuis.com/libro) *(172 páginas · Muestra gratuita de 30 páginas)*
+- **Ensayos con exportación APA 7, BibTeX y RIS:** [andialuis.com/blog](https://andialuis.com/blog)
+- **Libro (edición gratuita abierta):** [*Didáctica con Viveza Criolla: El camino del maestro para que un robot no lo reemplace*](https://andialuis.com/libro#leer-gratis) *(173 páginas · [DOI Zenodo](https://doi.org/10.5281/zenodo.25702339) · [Apple Books](https://books.apple.com/us/book/did%C3%A1ctica-con-viveza-criolla/id6852947877) · [Internet Archive](https://archive.org/details/didactica-con-viveza-criolla))*
 
 ---
 
