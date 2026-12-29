@@ -19,13 +19,13 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 
 | Repositorio | Propósito práctico | Stack y formato | Estado |
 | :--- | :--- | :--- | :--- |
-| [**`carpeta-pedagogica-2.0`**](https://github.com/andialuis/carpeta-pedagogica-2.0) | Gestión curricular, analítica DUA/CBL y dosieres Word automatizados | Python · Pipeline modular | Público |
-| [**`mural-leyendas-santa-cruz-ar`**](https://github.com/andialuis/mural-leyendas-santa-cruz-ar) | Mural escolar WebAR con 21 obras cruceñas, relieve 2.5D y hologramas · [Demo](https://andialuis.github.io/mural-leyendas-santa-cruz-ar/) | JS · A-Frame · MindAR · CI | Público |
-| [**`cbsc-ecosistema-digital-template`**](https://github.com/andialuis/cbsc-ecosistema-digital-template) | Plantilla arquitectónica saneada de ecosistema escolar federado (22+ módulos, Hub Central, RBAC y `_SHARED`) | Google Apps Script · HTML · CI | Público · Saneado |
-| [**`cretar-agentes-docentes`**](https://github.com/andialuis/cretar-agentes-docentes) | 7 plantillas CRETA+R validadas por esquema + compilador CLI + builder HTML offline | Markdown · JSON Schema · Python · HTML | Público · Validado |
-| [**`peaje-de-entrada-aula`**](https://github.com/andialuis/peaje-de-entrada-aula) | App de *práctica de recuperación* en 5 min con marcador cooperativo y modo proyector | HTML/JS/CSS 1 archivo 100 % offline | Público · Validado |
-| [**`boletin-dos-columnas-y-filtros`**](https://github.com/andialuis/boletin-dos-columnas-y-filtros) | Separación académica/convivencia + alertas Semana 2 + Protocolo 4 Filtros | Google Apps Script · Python CLI · HTML | Público · Validado |
-| [**`dataset-neuromitos-apa7`**](https://github.com/andialuis/dataset-neuromitos-apa7) | Base abierta de 21 bulos del Apéndice I + 32 DOIs en BibTeX + Frictionless Data | CSV · JSON · BibTeX · Python · CFF | Público · Validado |
+| [**`carpeta-pedagogica-2.0`**](https://github.com/andialuis/carpeta-pedagogica-2.0) | Gestión curricular, analítica DUA/CBL y dosieres Word automatizados (Win/macOS/Linux) | Python · FastAPI · Next.js · CI | Público · `v1.0.1` |
+| [**`mural-leyendas-santa-cruz-ar`**](https://github.com/andialuis/mural-leyendas-santa-cruz-ar) | Mural escolar WebAR con 21 obras cruceñas, relieve 2.5D y hologramas · [Probar en vivo](https://andialuis.github.io/mural-leyendas-santa-cruz-ar/) | JS · A-Frame · MindAR · CI | Público · `v2.22.0` |
+| [**`cbsc-ecosistema-digital-template`**](https://github.com/andialuis/cbsc-ecosistema-digital-template) | Plantilla arquitectónica saneada de ecosistema escolar federado (22+ módulos, Hub Central, RBAC y `_SHARED`) | Google Apps Script · Template · CI | Plantilla · `v1.0.0` |
+| [**`cretar-agentes-docentes`**](https://github.com/andialuis/cretar-agentes-docentes) | 7 plantillas CRETA+R validadas por esquema + compilador CLI + builder offline · [Probar en vivo](https://andialuis.github.io/cretar-agentes-docentes/) | JSON Schema · Python · Template · CI | Plantilla · `v1.1.0` |
+| [**`peaje-de-entrada-aula`**](https://github.com/andialuis/peaje-de-entrada-aula) | App de *práctica de recuperación* en 5 min con marcador cooperativo y modo proyector · [Probar en vivo](https://andialuis.github.io/peaje-de-entrada-aula/) | HTML/JS/CSS 100 % offline · CI | Público · `v2.0.0` |
+| [**`boletin-dos-columnas-y-filtros`**](https://github.com/andialuis/boletin-dos-columnas-y-filtros) | Separación académica/convivencia + alertas Semana 2 + Protocolo 4 Filtros · [Probar en vivo](https://andialuis.github.io/boletin-dos-columnas-y-filtros/) | Apps Script · Python CLI · Template · CI | Plantilla · `v1.1.0` |
+| [**`dataset-neuromitos-apa7`**](https://github.com/andialuis/dataset-neuromitos-apa7) | Base abierta de 21 bulos del Apéndice I + 32 DOIs en BibTeX | Frictionless · `CITATION.cff` · CI | Público · `v1.1.0` |
 
 ---
 
