@@ -20,7 +20,8 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 | Repositorio | Propósito práctico | Stack y formato | Estado |
 | :--- | :--- | :--- | :--- |
 | [**`carpeta-pedagogica-2.0`**](https://github.com/andialuis/carpeta-pedagogica-2.0) | Gestión curricular, analítica DUA/CBL y dosieres Word automatizados | Python · Pipeline modular | Público |
-| [**`mural-leyendas-santa-cruz-ar`**](https://github.com/andialuis/mural-leyendas-santa-cruz-ar) | Mural escolar WebAR con 21 obras cruceñas, relieve 2.5D y hologramas | JS · A-Frame · MindAR · CI | Público |
+| [**`mural-leyendas-santa-cruz-ar`**](https://github.com/andialuis/mural-leyendas-santa-cruz-ar) | Mural escolar WebAR con 21 obras cruceñas, relieve 2.5D y hologramas · [Demo](https://andialuis.github.io/mural-leyendas-santa-cruz-ar/) | JS · A-Frame · MindAR · CI | Público |
+| [**`cbsc-ecosistema-digital-template`**](https://github.com/andialuis/cbsc-ecosistema-digital-template) | Plantilla arquitectónica saneada de ecosistema escolar federado (22+ módulos, Hub Central, RBAC y `_SHARED`) | Google Apps Script · HTML · CI | Público · Saneado |
 | [**`cretar-agentes-docentes`**](https://github.com/andialuis/cretar-agentes-docentes) | 7 plantillas CRETA+R validadas por esquema + compilador CLI + builder HTML offline | Markdown · JSON Schema · Python · HTML | Público · Validado |
 | [**`peaje-de-entrada-aula`**](https://github.com/andialuis/peaje-de-entrada-aula) | App de *práctica de recuperación* en 5 min con marcador cooperativo y modo proyector | HTML/JS/CSS 1 archivo 100 % offline | Público · Validado |
 | [**`boletin-dos-columnas-y-filtros`**](https://github.com/andialuis/boletin-dos-columnas-y-filtros) | Separación académica/convivencia + alertas Semana 2 + Protocolo 4 Filtros | Google Apps Script · Python CLI · HTML | Público · Validado |
