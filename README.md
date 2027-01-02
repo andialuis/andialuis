@@ -36,6 +36,7 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 - **Laboratorio Docente IA:** [andialuis.com/laboratorio](https://andialuis.com/laboratorio) *(Diagnóstico psicométrico de mitos educativos, humor docente y simulador CRETA+R)*
 - **Ensayos con exportación APA 7, BibTeX y RIS:** [andialuis.com/blog](https://andialuis.com/blog)
 - **Libro (edición gratuita abierta):** [*Didáctica con Viveza Criolla: El camino del maestro para que un robot no lo reemplace*](https://andialuis.com/libro#leer-gratis) *(173 páginas · [DOI Zenodo](https://doi.org/10.5281/zenodo.25702339) · [Apple Books](https://books.apple.com/us/book/did%C3%A1ctica-con-viveza-criolla/id6852947877) · [Internet Archive](https://archive.org/details/didactica-con-viveza-criolla))*
+- **Juego educativo en Roblox:** [¡Profe vs. IA! — Cancha Inclinada](https://andialuis.com/juego) *(Sátira educativa 3D en cancha hasta 36°: 17 zonas, 5 minijuegos, demo oral y Bitácora OA1–OA5)*
 
 ---
 
