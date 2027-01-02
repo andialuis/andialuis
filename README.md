@@ -1,11 +1,11 @@
-### Luis Alfredo Andia Valverde
+# Luis Alfredo Andia Valverde
 
 [![Web Oficial](https://img.shields.io/badge/Web-andialuis.com-0D1E36?style=flat-square)](https://andialuis.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-andialuis-0A66C2?style=flat-square)](https://www.linkedin.com/in/andialuis/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--7426--666X-A6CE39?style=flat-square)](https://orcid.org/0009-0000-7426-666X)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Perfil-4285F4?style=flat-square)](https://scholar.google.com/citations?user=Hzdn-OwAAAAJ)
 [![Laboratorio IA](https://img.shields.io/badge/Laboratorio_IA-CRETA%2BR-B93822?style=flat-square)](https://andialuis.com/laboratorio)
-[![Libro Gratis](https://img.shields.io/badge/Libro-Edición_Gratuita_DOI-D97706?style=flat-square)](https://andialuis.com/libro#leer-gratis)
+[![Libro Gratis](https://img.shields.io/badge/Libro-Edici%C3%B3n_Gratuita_DOI-D97706?style=flat-square)](https://andialuis.com/libro#leer-gratis)
 [![YouTube](https://img.shields.io/badge/YouTube-@luisalfredoandia-C4302B?style=flat-square)](https://www.youtube.com/@luisalfredoandia)
 
 **Psicopedagogo · Magíster en Educación Superior · Ex Coordinador General Escolar · Docente de Posgrado y Asesor de Tesis (UCB / UAGRM)**  
@@ -15,7 +15,7 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 
 ---
 
-### Portafolio Técnico y Pedagógico Abierto
+## Portafolio Técnico y Pedagógico Abierto
 
 | Repositorio | Propósito práctico | Stack y formato | Estado |
 | :--- | :--- | :--- | :--- |
@@ -29,7 +29,7 @@ Exploro la intersección entre **didáctica basada en evidencia, gestión escola
 
 ---
 
-### Ecosistema en Línea y Obra Publicada
+## Ecosistema en Línea y Obra Publicada
 
 - **Portal principal y Hoja de Vida:** [andialuis.com](https://andialuis.com) · [andialuis.com/cv](https://andialuis.com/cv)
 - **LinkedIn profesional:** [linkedin.com/in/andialuis](https://www.linkedin.com/in/andialuis/)
